@@ -3,7 +3,7 @@
 Application web mobile pour suivre l’élection Miss France 2027 entre amies : noter les passages, voter pour les candidates, saisir les résultats annoncés et comparer les pronostics pendant une soirée partagée.
 
 **Application en ligne :** https://vote-ta-miss.vercel.app  
-**État décrit dans Claude :** dernière version publiée et vérifiée le 9 décembre 2026.
+**État :** dernière version publiée et vérifiée le 9 décembre 2026.
 
 ## Fonctionnalités
 
