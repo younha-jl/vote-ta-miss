@@ -62,7 +62,7 @@ Ouvrir ensuite http://localhost:8000. Les fonctionnalités partagées nécessite
 
 ## Déploiement
 
-Le site est servi par Vercel. Le dossier `.vercel/` contient des identifiants de liaison au projet et reste exclu du dépôt par `.gitignore`. Aucun dépôt distant GitHub n’était connecté dans l’état du projet observé ; ce dépôt est donc local pour le moment.
+Le site est servi par Vercel. Le dossier `.vercel/` contient des identifiants de liaison au projet et reste exclu du dépôt par `.gitignore`. Le dépôt source est [younha-jl/vote-ta-miss](https://github.com/younha-jl/vote-ta-miss) sur GitHub, en privé. La branche principale est `main`.
 
 ## Historique des dernières modifications rapportées
 
