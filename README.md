@@ -7,7 +7,7 @@ Application web mobile pour suivre l’élection Miss France 2027 entre amies : 
  
 ## Projet et rôle
  
-Projet personnel de Younha Jean-Louis : idée, règles du jeu, choix produit et UX, pilotage du développement avec un assistant IA de code, mise en ligne.
+Projet personnel : idée, règles du jeu, choix produit et UX, pilotage du développement avec un assistant IA de code, mise en ligne.
  
 Choix UX principaux :
  
